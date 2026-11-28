@@ -1,0 +1,6 @@
+{
+  "name": "LogoCraft",
+  "description": "Interactive brand logo studio with customizable vector emblems, typography, palettes, cloud-synced projects, and high-resolution PNG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
